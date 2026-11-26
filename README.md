@@ -1,2 +1,2 @@
-# trial
-get used to it
+# My first file in github
+Getting used to it
